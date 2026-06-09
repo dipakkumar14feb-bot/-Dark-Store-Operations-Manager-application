@@ -1,0 +1,6 @@
+{
+  "name": "Dark Store Operations Manager",
+  "description": "An all-in-one operations portal to manage day-to-day dark store inventory, inbound/outbound orders, manpower schedules, KPIs, compliance audits, and AI-powered operational assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
